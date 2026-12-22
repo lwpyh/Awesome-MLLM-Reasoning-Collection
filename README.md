@@ -436,6 +436,8 @@ An evolutionary landscape of several representative multi-modal reasoning framew
 <a name="Spatio-TemporalReasoning"></a>
 ### Spatial and Temporal Grounding and Understanding
 #### Image MLLM
+* 26.10 [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | [Paper📑](https://arxiv.org/abs/2610.32177) | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) | [GitHub](https://github.com/neuroailab/psi-0.6)
+  - Learns when to use depth, camera pose, optical flow or imagined views to reason about a scene.
 * 26.02 [GeoWorld: Geometric World Models](https://arxiv.org/abs/2602.23058) | [Paper📑](https://arxiv.org/abs/2602.23058)
   - Hyperbolic JEPA preserving latent state structures for improved long-horizon world model prediction and Geometric RL planning (CVPR 2026). | Task: Spatial Reasoning
 * 26.02 [When and How Much to Imagine: Adaptive Test-Time Scaling with World Models for Visual Spatial Reasoning](https://arxiv.org/abs/2602.08236) | [Paper📑](https://arxiv.org/abs/2602.08236) [Code🖥️](https://github.com/Yui010206/Adaptive-Visual-Imagination-Control)
